@@ -1,0 +1,6 @@
+Mesh CC0 by Eugene Loza
+Textures used:
+wood-texture-1385971795zJs_CC0_by_Petr_Kovar.jpg
+iron_Medieval_CC0_by_Nobiax_diffuse.tga
+Other texture elements by Eugene Loza (CC0)
+

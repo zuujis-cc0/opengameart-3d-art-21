@@ -1,0 +1,44 @@
+# Made using Asset Forge (1.3)
+
+:models
+Aircraft/ship_hull[(0, 2.3, 0);(0.0, 0.0, 0.0);(1.2, 1.0, 1.0);(0.0, 0.0, 0.0);blueSteel+_defaultMat]
+Aircraft/ship_frontEdge[(0, 2.3, -0.7);(0.0, 0.0, 0.0);(1.0, 1.0, 0.4);(0.0, 0.0, 0.0);blueSteel+_defaultMat]
+Aircraft/engine_corner[(1, 2.5, 0.1);(0.0, 0.0, 0.0);(1.0, 1.0, 0.8);(0.0, 0.0, 0.0);_defaultMat+blueSteel+black]
+Aircraft/engine_corner[(-1, 2.5, 0.1);(0.0, 0.0, 0.0);(-1.0, 1.0, 0.8);(0.0, 0.0, 0.0);_defaultMat+blueSteel+black]
+Aircraft/engine_high[(1.1, 2.4, 0.5);(0.0, 0.0, 0.0);(1.0, 0.8, 0.6);(0.0, 0.0, 0.0);blueSteel+_defaultMat+black+engine]
+Aircraft/engine_high[(-1.1, 2.4, 0.5);(0.0, 0.0, 0.0);(1.0, 0.8, 0.6);(0.0, 0.0, 0.0);blueSteel+_defaultMat+black+engine]
+Aircraft/engine_large[(0, 2.1, 0.4);(0.0, 0.0, 0.0);(1.0, 1.0, 0.6);(0.0, 0.0, 0.0);_defaultMat+engine+black]
+Aircraft/wing_diagonalFin[(1.85, 2.6, 0);(0.0, 0.0, 0.0);(0.7, 1.0, 1.0);(0.0, 0.0, 0.0);blueSteel+_defaultMat]
+Aircraft/wing_diagonalFin[(-1.85, 2.6, 0);(0.0, 0.0, 0.0);(-0.7, 1.0, 1.0);(0.0, 0.0, 0.0);blueSteel+_defaultMat]
+Aircraft/engine_large[(-0.5, 0.5, -0.4);(90.0, 0.0, 0.0);(1.0, 1.0, 1.0);engine_large_0;blueSteel+engine+black]
+Aircraft/engine_large[(0.5, 0.5, -0.4);(90.0, 0.0, 0.0);(1.0, 1.0, 1.0);engine_large_3;blueSteel+engine+black]
+Aircraft/ship_cargoBody[(-0.05, 2.9, 0.05);(0.0, 180.0, 180.0);(1.1, 1.1, 0.5);ship_cargoBody_4;blueSteel+_defaultMat]
+#ShipParts/Pylon05[(-1.1, 2, -0.2);(0.0, 0.0, 315.0);(1.0, 1.0, 1.0);Pylon05_1;_defaultMat+black+blueSteel]
+#ShipParts/Pylon05[(1.1, 2, -0.2);(0.0, 0.0, 45.0);(1.0, 1.0, 1.0);Pylon05_3;_defaultMat+black+blueSteel]
+#ShipParts/Engine12g[(-1.05, 1.8, -0.55);(0.0, 0.0, 0.0);(0.5, 0.5, 0.5);Engine12g_4;engine+blueSteel+black+_defaultMat]
+#ShipParts/Engine12g[(1.05, 1.8, -0.55);(0.0, 0.0, 0.0);(0.5, 0.5, 0.5);Engine12g_5;engine+blueSteel+black+_defaultMat]
+Aircraft/ship_hull[(0, 1.7, -0.15);(0.0, 0.0, 0.0);(1.0, 1.3, 0.7);ship_hull_7;blueSteel+_defaultMat]
+#ShipParts/Cabin08[(0, 2.9, -0.1);(0.0, 0.0, 0.0);(0.6, 1.0, 0.4);Cabin08_8;_defaultMat+blueSteel+blueSteel]
+Aircraft/ship_frontEdge[(0, 2.3, -0.65);(0.0, 0.0, 180.0);(0.8, 1.1, 0.3);ship_frontEdge_9;blueSteel+_defaultMat]
+Aircraft/engine_large[(0.45, 1.4, -0.25);(90.0, 0.0, 0.0);(0.7, 0.5, 1.0);engine_large_11;_defaultMat+engine+black]
+Aircraft/engine_large[(-0.45, 1.4, -0.25);(90.0, 0.0, 0.0);(0.7, 0.5, 1.0);engine_large_12;_defaultMat+engine+black]
+#ShipParts/Hull10[(-0.5, 0, -0.55);(0.0, 0.0, 0.0);(1.0, 0.6, 0.5);Hull10_13;_defaultMat+blueSteel]
+#ShipParts/Hull10[(0.5, 0, -0.55);(0.0, 0.0, 0.0);(1.0, 0.6, 0.5);Hull10_14;_defaultMat+blueSteel]
+#ShipParts/Cabin06[(0, 2.6, -0.55);(0.0, 0.0, 0.0);(0.6, 0.4, 0.5);Cabin06_1;glass]
+Vehicles/wheel_smallVintage%[(2.4, 1.9, -0.1);(0.0, 0.0, 0.0);(5.8, 0.6, 1.0);wheel_smallVintage%_0;_defaultMat+blueSteel+_defaultMat]
+Vehicles/wheel_smallVintage%[(-2.4, 1.9, -0.1);(0.0, 0.0, 0.0);(-5.8, -0.6, -1.0);wheel_smallVintage%_1;_defaultMat+blueSteel+_defaultMat]
+#ShipParts/Antenna02[(-1, 3, 0);(0.0, 0.0, 0.0);(1.0, 1.0, 1.0);Antenna02_2;black+_defaultMat+blueSteel]
+Primitives/block_rounded[(0.8, 3, -0.05);(0.0, 0.0, 0.0);(0.4, 0.1, 0.3);block_rounded_5;_defaultMat]
+
+:materials
+blueSteel[RGBA(0.027, 0.400, 0.694, 1.000);]
+_defaultMat[RGBA(1.000, 1.000, 1.000, 1.000);]
+black[RGBA(0.267, 0.267, 0.267, 1.000);]
+engine[RGBA(0.459, 1.000, 0.855, 1.000);]
+glass[RGBA(0.298, 0.314, 0.365, 1.000);]
+tire[RGBA(0.298, 0.314, 0.365, 1.000);]
+light[RGBA(1.000, 1.000, 1.000, 1.000);]
+
+:textures
+
+:extra

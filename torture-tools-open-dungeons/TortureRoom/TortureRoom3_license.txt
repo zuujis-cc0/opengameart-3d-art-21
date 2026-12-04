@@ -1,0 +1,4 @@
+Mesh CC0 by Eugene Loza
+Textures:
+CC0 by Eugene Loza DSCF6355_1024_notseamless.png
+Pattern_182_CC0_by_Nobiax_diffuse.tga
